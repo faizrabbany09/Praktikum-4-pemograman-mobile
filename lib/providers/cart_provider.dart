@@ -23,6 +23,11 @@ class CartProvider extends ChangeNotifier {
   //   2. lalu memanggil notifyListeners()
   // Lanjutkan ke Tugas 1b di lib/screens/cart_screen.dart.
 
+  void removeItem(Item item) {
+    _items.remove(item);
+    notifyListeners();
+  }
+
   void clearCart() {
     _items.clear();
     notifyListeners();
